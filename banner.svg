@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Shubham Tharwani, Backend Tech and AI Lead, building agentic AI in production">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0b1020"/>
+<stop offset="1" stop-color="#111a33"/>
+</linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#5eead4"/>
+<stop offset="1" stop-color="#818cf8"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#5eead4" stop-opacity="0.35"/>
+<stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+</radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+<path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+</pattern>
+</defs>
+<style>
+.t1{font:700 52px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#f8fafc;opacity:0;animation:up .9s ease-out .1s forwards}
+.t2{font:600 24px 'Segoe UI',Helvetica,Arial,sans-serif;fill:url(#accent);opacity:0;animation:up .9s ease-out .4s forwards}
+.t3{font:400 18px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#94a3b8;opacity:0;animation:up .9s ease-out .7s forwards}
+.edge{stroke:#334155;stroke-width:2;fill:none}
+.flow{stroke:url(#accent);stroke-width:2.5;fill:none;stroke-dasharray:10 150;animation:flow 2.4s linear infinite}
+.d2{animation-delay:.6s}.d3{animation-delay:1.2s}.d4{animation-delay:1.8s}.d5{animation-delay:.9s}
+.node{fill:#0f172a;stroke:#5eead4;stroke-width:2}
+.hub{fill:#0f172a;stroke:#818cf8;stroke-width:2.5}
+.halo{fill:url(#glow);transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+.lbl{font:600 13px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#e2e8f0;text-anchor:middle}
+.cursor{fill:#5eead4;animation:blink 1s steps(1) infinite}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes flow{from{stroke-dashoffset:160}to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{transform:scale(.85);opacity:.5}50%{transform:scale(1.15);opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+<text x="64" y="128" class="t1">Shubham Tharwani</text>
+<text x="64" y="172" class="t2">Backend Tech &amp; AI Lead</text>
+<text x="64" y="214" class="t3">Agentic AI in production · AWS Bedrock · Vertex AI · Java · Spring Boot</text>
+<rect x="64" y="236" width="12" height="3" class="cursor"/>
+<g transform="translate(770 0)">
+<path class="edge" d="M210 160 L90 80"/>
+<path class="edge" d="M210 160 L90 240"/>
+<path class="edge" d="M210 160 L330 80"/>
+<path class="edge" d="M210 160 L330 240"/>
+<path class="edge" d="M90 80 L90 240"/>
+<path class="flow" d="M90 80 L210 160"/>
+<path class="flow d2" d="M210 160 L330 80"/>
+<path class="flow d3" d="M90 240 L210 160"/>
+<path class="flow d4" d="M210 160 L330 240"/>
+<path class="flow d5" d="M90 80 L90 240"/>
+<circle cx="210" cy="160" r="70" class="halo"/>
+<circle cx="210" cy="160" r="38" class="hub"/>
+<text x="210" y="165" class="lbl">LLM</text>
+<circle cx="90" cy="80" r="30" class="node"/><text x="90" y="85" class="lbl">Agent</text>
+<circle cx="90" cy="240" r="30" class="node"/><text x="90" y="245" class="lbl">Agent</text>
+<circle cx="330" cy="80" r="30" class="node"/><text x="330" y="85" class="lbl">Tools</text>
+<circle cx="330" cy="240" r="30" class="node"/><text x="330" y="245" class="lbl">Data</text>
+</g>
+</svg>
