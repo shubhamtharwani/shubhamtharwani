@@ -60,4 +60,4 @@ MS in Machine Learning and AI, Liverpool John Moores University with IIIT Bangal
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/shubham-tharwani) · shubham.tharwani1847@gmail.com
+[LinkedIn](https://www.linkedin.com/in/shubham-tharwani) · shubham.tharwani1847@gmail.com · shubh.ttharwani@gmail.com
